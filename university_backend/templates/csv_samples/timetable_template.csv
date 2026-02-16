@@ -1,0 +1,4 @@
+course_code,faculty_id,room_number,day_of_week,start_time,end_time,academic_year,semester
+CSE101,FAC00001,A101,Monday,09:00,10:00,2024-2025,Fall
+CSE101,FAC00001,A101,Wednesday,09:00,10:00,2024-2025,Fall
+CSE201,FAC00002,A102,Tuesday,11:00,12:30,2024-2025,Fall

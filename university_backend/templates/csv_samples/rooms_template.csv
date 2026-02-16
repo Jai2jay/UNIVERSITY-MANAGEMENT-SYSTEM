@@ -1,0 +1,4 @@
+room_number,room_name,building,floor,capacity,room_type,has_projector,has_ac
+A101,Lecture Hall 1,A Block,1,60,Classroom,true,true
+A102,Lab 1,A Block,1,30,Lab,true,true
+B201,Seminar Hall,B Block,2,100,Lecture Hall,true,true

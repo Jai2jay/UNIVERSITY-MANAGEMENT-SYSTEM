@@ -1,0 +1,31 @@
+course_code,course_name,credits,department_code,semester,course_type,description,max_capacity
+CSE101,Introduction to Programming,4,CSE,1,Core,Basics of C and Python programming,60
+CSE201,Data Structures,4,CSE,3,Core,Arrays linked lists trees graphs,60
+CSE202,Object Oriented Programming,3,CSE,3,Core,OOP concepts using Java,60
+CSE301,Database Management Systems,4,CSE,5,Core,SQL relational algebra normalization,60
+CSE302,Operating Systems,4,CSE,5,Core,Process management memory and file systems,60
+CSE303,Computer Networks,3,CSE,5,Core,OSI model TCP IP routing,60
+CSE401,Machine Learning,4,CSE,7,Elective,Supervised and unsupervised learning,45
+CSE402,Web Technologies,3,CSE,7,Elective,HTML CSS JavaScript and frameworks,50
+CSE403,Cloud Computing,3,CSE,7,Elective,AWS Azure and cloud architectures,40
+CSE404,Cybersecurity,3,CSE,7,Elective,Network security cryptography,40
+ECE101,Basic Electronics,4,ECE,1,Core,Diodes transistors and op-amps,60
+ECE201,Signals and Systems,4,ECE,3,Core,Fourier and Laplace transforms,60
+ECE202,Digital Electronics,3,ECE,3,Core,Logic gates flip-flops counters,60
+ECE301,Microprocessors,4,ECE,5,Core,8086 architecture and programming,60
+ECE302,Communication Systems,4,ECE,5,Core,AM FM modulation techniques,60
+ECE303,VLSI Design,3,ECE,5,Core,CMOS technology and layout,50
+ECE401,Embedded Systems,4,ECE,7,Elective,ARM architecture real-time OS,40
+ECE402,Power Electronics,3,ECE,7,Elective,Converters inverters and drives,45
+ECE403,IoT Applications,3,ECE,7,Elective,Sensors protocols and platforms,40
+ECE404,Antenna Design,3,ECE,7,Elective,Dipole patch and array antennas,35
+ME101,Engineering Mechanics,4,ME,1,Core,Statics dynamics and rigid bodies,60
+ME201,Thermodynamics,4,ME,3,Core,Laws of thermodynamics and cycles,60
+ME202,Strength of Materials,3,ME,3,Core,Stress strain and beam theory,60
+ME301,Fluid Mechanics,4,ME,5,Core,Bernoulli equation pipe flow,60
+ME302,Heat Transfer,4,ME,5,Core,Conduction convection radiation,60
+ME303,Manufacturing Processes,3,ME,5,Core,Casting welding machining,55
+ME401,Robotics,4,ME,7,Elective,Kinematics dynamics and control,40
+ME402,Finite Element Analysis,3,ME,7,Elective,FEA methods and applications,40
+ME403,Automobile Engineering,3,ME,7,Elective,IC engines transmission systems,45
+ME404,Renewable Energy,3,ME,7,Elective,Solar wind and biomass energy,40

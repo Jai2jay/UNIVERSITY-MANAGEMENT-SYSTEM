@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f7; }
+        .email-wrapper { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .email-header { background-color: #2C3E50; padding: 30px; text-align: center; }
+        .email-header h1 { color: #ffffff; margin: 0; font-size: 24px; }
+        .email-body { padding: 30px; }
+        .email-body h2 { color: #2C3E50; margin-top: 0; }
+        .email-body p { color: #555; line-height: 1.6; }
+        table.report { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table.report th { background-color: #2C3E50; color: #fff; padding: 10px; text-align: left; }
+        table.report td { padding: 8px 10px; border-bottom: 1px solid #eee; }
+        table.report tr:nth-child(even) { background-color: #f8f9fa; }
+        .good { color: #27ae60; font-weight: bold; }
+        .bad { color: #e74c3c; font-weight: bold; }
+        .summary { background-color: #f0f3f5; padding: 15px; border-radius: 5px; margin-top: 20px; text-align: center; }
+        .summary .big { font-size: 32px; font-weight: bold; color: #2C3E50; }
+        .email-footer { background-color: #f4f4f7; padding: 20px; text-align: center; font-size: 12px; color: #999; }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="email-header">
+            <h1>University Management System</h1>
+        </div>
+        <div class="email-body">
+            <h2>Weekly Attendance Report</h2>
+            <p>Dear {{ student_name }},</p>
+            <p>Here is your attendance summary for the week ending {{ week_ending }}:</p>
+            <table class="report">
+                <tr>
+                    <th>Course</th>
+                    <th>Attended</th>
+                    <th>Total</th>
+                    <th>Percentage</th>
+                </tr>
+                {% for course in courses %}
+                <tr>
+                    <td>{{ course.name }}</td>
+                    <td>{{ course.attended }}</td>
+                    <td>{{ course.total }}</td>
+                    <td class="{% if course.percentage >= 75 %}good{% else %}bad{% endif %}">{{ course.percentage }}%</td>
+                </tr>
+                {% endfor %}
+            </table>
+            <div class="summary">
+                <p>Overall Attendance</p>
+                <p class="big">{{ overall_percentage }}%</p>
+            </div>
+            <p>Regards,<br><strong>University Administration</strong></p>
+        </div>
+        <div class="email-footer">
+            <p>&copy; {{ year }} University Management System. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

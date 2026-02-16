@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f7; }
+        .email-wrapper { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .email-header { background-color: #2C3E50; padding: 30px; text-align: center; }
+        .email-header h1 { color: #ffffff; margin: 0; font-size: 24px; }
+        .email-body { padding: 30px; }
+        .email-body h2 { color: #2C3E50; margin-top: 0; }
+        .email-body p { color: #555; line-height: 1.6; }
+        .exam-card { background-color: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 20px; margin: 20px 0; }
+        .exam-card .badge { display: inline-block; background-color: #3498db; color: #fff; padding: 4px 12px; border-radius: 4px; font-size: 12px; margin-bottom: 10px; }
+        .exam-card h3 { margin: 5px 0; color: #2C3E50; }
+        .exam-card table { width: 100%; margin-top: 10px; }
+        .exam-card td { padding: 6px 0; color: #555; }
+        .exam-card td:first-child { font-weight: bold; width: 120px; }
+        .email-footer { background-color: #f4f4f7; padding: 20px; text-align: center; font-size: 12px; color: #999; }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="email-header">
+            <h1>University Management System</h1>
+        </div>
+        <div class="email-body">
+            <h2>Exam Notification</h2>
+            <p>Dear {{ student_name }},</p>
+            <p>This is to inform you about your upcoming examination:</p>
+            <div class="exam-card">
+                <span class="badge">{{ exam_type }}</span>
+                <h3>{{ course_name }}</h3>
+                <table>
+                    <tr><td>Course Code</td><td>{{ course_code }}</td></tr>
+                    <tr><td>Date</td><td>{{ exam_date }}</td></tr>
+                    <tr><td>Time</td><td>{{ start_time }} - {{ end_time }}</td></tr>
+                    <tr><td>Duration</td><td>{{ duration }} minutes</td></tr>
+                    <tr><td>Room</td><td>{{ room }}</td></tr>
+                    {% if total_marks %}<tr><td>Total Marks</td><td>{{ total_marks }}</td></tr>{% endif %}
+                </table>
+            </div>
+            <p><strong>Important:</strong> Please arrive at least 15 minutes before the scheduled time. Carry your university ID card.</p>
+            <p>Regards,<br><strong>University Administration</strong></p>
+        </div>
+        <div class="email-footer">
+            <p>&copy; {{ year }} University Management System. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

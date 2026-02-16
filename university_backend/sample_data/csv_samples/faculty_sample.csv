@@ -1,0 +1,21 @@
+faculty_id,first_name,last_name,email,password,phone_number,date_of_birth,gender,department_code,specialization,qualification,experience_years,joining_date
+FAC2024001,Dr. Rajesh,Kumar,rajesh.kumar@university.edu,password123,9876543301,1975-06-15,Male,CSE,Artificial Intelligence,PhD,20,2005-01-10
+FAC2024002,Dr. Priya,Sharma,priya.sharma@university.edu,password123,9876543302,1980-03-22,Female,CSE,Database Systems,PhD,15,2010-07-01
+FAC2024003,Dr. Amit,Patel,amit.patel@university.edu,password123,9876543303,1978-11-08,Male,ECE,VLSI Design,PhD,18,2007-03-15
+FAC2024004,Dr. Sunita,Reddy,sunita.reddy@university.edu,password123,9876543304,1982-09-14,Female,ECE,Signal Processing,PhD,12,2013-06-01
+FAC2024005,Dr. Vikram,Singh,vikram.singh@university.edu,password123,9876543305,1976-04-30,Male,ME,Thermodynamics,PhD,22,2003-08-20
+FAC2024006,Dr. Ananya,Gupta,ananya.gupta@university.edu,password123,9876543306,1985-01-17,Female,ME,Robotics,PhD,10,2015-01-05
+FAC2024007,Dr. Sanjay,Joshi,sanjay.joshi@university.edu,password123,9876543307,1974-08-25,Male,CSE,Computer Networks,PhD,25,2000-09-01
+FAC2024008,Dr. Meera,Nair,meera.nair@university.edu,password123,9876543308,1983-12-03,Female,CSE,Cybersecurity,PhD,13,2012-02-14
+FAC2024009,Dr. Ravi,Verma,ravi.verma@university.edu,password123,9876543309,1979-07-19,Male,ECE,Embedded Systems,PhD,17,2008-11-01
+FAC2024010,Dr. Kavita,Iyer,kavita.iyer@university.edu,password123,9876543310,1981-05-11,Female,ECE,Communication Systems,PhD,14,2011-04-15
+FAC2024011,Dr. Arjun,Rao,arjun.rao@university.edu,password123,9876543311,1977-02-28,Male,ME,Fluid Mechanics,PhD,20,2005-07-01
+FAC2024012,Prof. Deepa,Menon,deepa.menon@university.edu,password123,9876543312,1988-10-06,Female,ME,Manufacturing,Diploma,7,2018-01-10
+FAC2024013,Dr. Nikhil,Bhat,nikhil.bhat@university.edu,password123,9876543313,1980-06-23,Male,CSE,Machine Learning,PhD,16,2009-05-20
+FAC2024014,Dr. Pallavi,Desai,pallavi.desai@university.edu,password123,9876543314,1984-03-09,Female,CSE,Software Engineering,PhD,11,2014-08-01
+FAC2024015,Dr. Suresh,Kulkarni,suresh.kulkarni@university.edu,password123,9876543315,1973-11-27,Male,ECE,Power Electronics,PhD,28,1998-06-15
+FAC2024016,Dr. Lakshmi,Pillai,lakshmi.pillai@university.edu,password123,9876543316,1986-08-14,Female,ECE,Microprocessors,PhD,9,2016-09-01
+FAC2024017,Dr. Ganesh,Hegde,ganesh.hegde@university.edu,password123,9876543317,1975-04-01,Male,ME,Heat Transfer,PhD,23,2002-12-01
+FAC2024018,Dr. Swathi,Acharya,swathi.acharya@university.edu,password123,9876543318,1987-09-18,Female,ME,Material Science,PhD,8,2017-06-15
+FAC2024019,Dr. Mohan,Krishnan,mohan.krishnan@university.edu,password123,9876543319,1981-01-30,Male,CSE,Data Mining,PhD,15,2010-11-01
+FAC2024020,Dr. Revathi,Sundaram,revathi.sundaram@university.edu,password123,9876543320,1983-07-04,Female,CSE,Cloud Computing,PhD,12,2013-03-20

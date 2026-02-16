@@ -1,0 +1,4 @@
+course_code,course_name,credits,department_code,semester,course_type,description
+CSE101,Introduction to Programming,4,CSE,1,Core,Fundamentals of programming using Python
+CSE201,Data Structures,4,CSE,2,Core,Data structures and algorithms
+ECE101,Circuit Theory,3,ECE,1,Core,Basic electrical circuit analysis

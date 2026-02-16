@@ -1,0 +1,203 @@
+
+======================================================================
+UNIVERSITY MANAGEMENT SYSTEM ΓÇö COMPREHENSIVE TEST
+======================================================================
+Student: arjun.verma191@student.university.edu (profile: 422cc093-fe44-492a-bf68-3dafa7138705)
+Faculty: kavita.das@university.edu (profile: 9c292f0c-67c3-4546-a3b0-97f797546da8)
+Admin:   admin@university.edu
+
+======================================================================
+SECTION 1: AUTHENTICATION
+======================================================================
+  [PASS] [1.1] Student login 2344ms
+       Status: 200
+  [PASS] [1.1b] Login response includes profile_id 
+       profile_id=422cc093-fe44-492a-bf68-3dafa7138705
+  [PASS] [1.2] Faculty login 2377ms
+       Status: 200
+  [PASS] [1.3] Admin login 2404ms
+       Status: 200
+  [PASS] [1.4] Invalid login rejected 2426ms
+       Status: 400
+  [PASS] [1.5] Me endpoint returns user info 2064ms
+       Status: 200
+  [PASS] [1.6] Change password works 2607ms
+       Status: 200
+  [PASS] [1.6b] Password changed back successfully 
+  [PASS] [1.7] Unauthenticated access blocked 2046ms
+       Status: 401
+  [PASS] [1.8] Student blocked from admin dashboard 2055ms
+       Status: 403
+
+======================================================================
+SECTION 2: STUDENT ENDPOINTS (profile UUID)
+======================================================================
+  [PASS] [2.1] Student dashboard 2052ms
+       Status: 200
+  [PASS] [2.1b] Dashboard has expected keys 
+       Keys: ['student', 'today_classes', 'attendance_summary', 'enrolled_courses', 'upcoming_exams', 'notifications', 'attendance_warnings']
+  [PASS] [2.2] Student profile detail 2051ms
+       Status: 200
+  [PASS] [2.3] Student timetable 2050ms
+       Status: 200
+  [PASS] [2.4] Student attendance summary 2034ms
+       Status: 200
+  [PASS] [2.5] Student courses 2037ms
+       Status: 200
+  [PASS] [2.6] Student exams 2061ms
+       Status: 200
+  [PASS] [2.7] Student notifications 2048ms
+       Status: 200
+
+======================================================================
+SECTION 3: FACULTY ENDPOINTS (profile UUID)
+======================================================================
+  [PASS] [3.1] Faculty dashboard 2063ms
+       Status: 200
+  [PASS] [3.1b] Dashboard has expected keys 
+       Keys: ['faculty', 'today_classes', 'courses_teaching', 'upcoming_exams', 'total_students', 'notifications']
+  [PASS] [3.2] Faculty profile detail 2043ms
+       Status: 200
+  [PASS] [3.3] Faculty courses 2067ms
+       Status: 200
+  [PASS] [3.4] Faculty timetable 2068ms
+       Status: 200
+  [PASS] [3.5] Faculty students 2063ms
+       Status: 200
+  [PASS] [3.6] Faculty exams 2064ms
+       Status: 200
+  [PASS] [3.7] Mark attendance 2050ms
+       Status: 200
+
+======================================================================
+SECTION 4: ADMIN DASHBOARD & ANALYTICS
+======================================================================
+  [PASS] [4.1] Admin dashboard 2068ms
+       Status: 200
+  [PASS] [4.1b] Admin stats present 
+       Students=191, Faculty=10, Depts=6
+  [PASS] [4.2] Attendance analytics 2076ms
+       Status: 200
+  [PASS] [4.3] Course analytics 2076ms
+       Status: 200
+  [PASS] [4.4] Department analytics 2081ms
+       Status: 200
+
+======================================================================
+SECTION 5: CRUD OPERATIONS (admin)
+======================================================================
+  [PASS] [5.1-Students] List Students 2062ms
+       Status: 200
+  [PASS] [5.1-Faculty] List Faculty 2063ms
+       Status: 200
+  [PASS] [5.1-Courses] List Courses 2047ms
+       Status: 200
+  [PASS] [5.1-Departments] List Departments 2050ms
+       Status: 200
+  [PASS] [5.1-Rooms] List Rooms 2081ms
+       Status: 200
+  [PASS] [5.1-Allocations] List Allocations 2082ms
+       Status: 200
+  [PASS] [5.1-Enrollments] List Enrollments 2052ms
+       Status: 200
+  [PASS] [5.2] Create department 2054ms
+       Status: 201
+  [PASS] [5.3] Create room 2049ms
+       Status: 201
+  [FAIL] [5.4] Create course 2044ms
+       Expected 201, got 400: {"success":false,"error":{"code":"VALIDATION_ERROR","message":"Invalid input data","details":{"course_code":["course with this course code already exists."]}}}
+  [PASS] [5.7] Delete room 2052ms
+       Status: 204
+  [PASS] [5.8] Delete department 2090ms
+       Status: 204
+  [PASS] [5.9] Available rooms query 2051ms
+       Status: 200
+
+======================================================================
+SECTION 6: REGISTRATION FLOWS
+======================================================================
+  [FAIL] [6.1] Student registration 2353ms
+       Expected [200, 201], got 201: {"success":true,"message":"Student registered successfully.","tokens":{"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcxMDgxMzYx
+  [PASS] [6.1] Student registration 2353ms
+       Status: 201
+  [PASS] [6.2] Faculty registration 2335ms
+       Status: 201
+  [PASS] [6.3] Cleanup test users 
+
+======================================================================
+SECTION 7: BULK UPLOAD
+======================================================================
+  [PASS] [7.1-Student] Download Student template 2032ms
+       Content-Type: text/csv
+  [PASS] [7.1-Faculty] Download Faculty template 2047ms
+       Content-Type: text/csv
+  [PASS] [7.1-Course] Download Course template 2052ms
+       Content-Type: text/csv
+  [PASS] [7.2] Reject non-CSV file 2044ms
+       Status: 400
+  [PASS] [7.3] Bulk upload with mixed rows 
+       Total=2, Valid=1, Errors=3
+  [PASS] [7.3b] Valid row imported 
+
+======================================================================
+SECTION 8: TIMETABLE GENERATION
+======================================================================
+  [WARN] [8.1] Timetable generation 2070ms
+       Status: 404, <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>Page not found at /api/timetable/generate/</title>
+  <meta name="rob
+  [FAIL] [8.2] List timetable slots 2084ms
+       Expected 200, got 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>Page not found at /api/timetable/</title>
+  <meta name="ro
+
+======================================================================
+SECTION 9: NOTIFICATIONS & EXAMS
+======================================================================
+  [PASS] [9.1] List notifications 2053ms
+       Status: 200
+  [PASS] [9.2] List exams 2039ms
+       Status: 200
+
+======================================================================
+SECTION 10: RBAC & EDGE CASES
+======================================================================
+  [PASS] [10.1] Student cannot create department 2072ms
+       Status: 403
+  [PASS] [10.2] Student cannot delete student 2039ms
+       Status: 403
+  [PASS] [10.3] Faculty cannot access admin dashboard 2053ms
+       Status: 403
+  [PASS] [10.4] Non-existent student returns 404 2062ms
+       Status: 404
+
+======================================================================
+TEST SUMMARY
+======================================================================
+  [PASS] PASSED: 58
+  [FAIL] FAILED: 3
+  [WARN] WARNED: 1
+  TOTAL: 62
+======================================================================
+
+FAILURES:
+  [FAIL] [5.4] Create course: Expected 201, got 400: {"success":false,"error":{"code":"VALIDATION_ERROR","message":"Invalid input data","details":{"course_code":["course with this 
+  [FAIL] [6.1] Student registration: Expected [200, 201], got 201: {"success":true,"message":"Student registered successfully.","tokens":{"access":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.ey
+  [FAIL] [8.2] List timetable slots: Expected 200, got 404: <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>Page not
+
+WARNINGS:
+  [WARN] [8.1] Timetable generation: Status: 404, <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>Page not found at 
